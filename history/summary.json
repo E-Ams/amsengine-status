@@ -4,22 +4,23 @@
     "url": "https://amsengine.dev",
     "icon": "https://icons.duckduckgo.com/ip3/amsengine.dev.ico",
     "slug": "portfolio",
-    "status": "up",
-    "uptime": "97.64%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "84.61%",
-    "uptimeMonth": "96.46%",
-    "uptimeYear": "97.64%",
+    "status": "down",
+    "uptime": "97.66%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "84.56%",
+    "uptimeMonth": "96.45%",
+    "uptimeYear": "97.66%",
     "time": 1535,
-    "timeDay": 1644,
-    "timeWeek": 1701,
-    "timeMonth": 1652,
+    "timeDay": 1834,
+    "timeWeek": 1737,
+    "timeMonth": 1645,
     "timeYear": 1535,
     "dailyMinutesDown": {
       "2026-12-12": 179,
       "2026-12-11": 716,
       "2026-12-16": 219,
-      "2026-12-15": 437
+      "2026-12-15": 437,
+      "2026-12-17": 5
     }
   },
   {
@@ -27,22 +28,23 @@
     "url": "https://uses.amsengine.dev",
     "icon": "https://icons.duckduckgo.com/ip3/uses.amsengine.dev.ico",
     "slug": "uses",
-    "status": "up",
-    "uptime": "97.65%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "84.71%",
+    "status": "down",
+    "uptime": "97.68%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "84.70%",
     "uptimeMonth": "96.48%",
-    "uptimeYear": "97.65%",
+    "uptimeYear": "97.68%",
     "time": 1076,
-    "timeDay": 1092,
-    "timeWeek": 1150,
-    "timeMonth": 1143,
+    "timeDay": 1204,
+    "timeWeek": 1164,
+    "timeMonth": 1139,
     "timeYear": 1076,
     "dailyMinutesDown": {
       "2026-12-12": 179,
       "2026-12-11": 711,
       "2026-12-16": 219,
-      "2026-12-15": 432
+      "2026-12-15": 432,
+      "2026-12-17": 0
     }
   }
 ]
